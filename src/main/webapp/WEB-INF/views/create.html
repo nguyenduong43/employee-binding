@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<form th:action="@{/employee/add-employee}" method="post" th:object="${employee}">
+    ID <input type="text" th:field="*{id}"/>
+    Name <input type="text" th:field="*{name}"/>
+    contactNumber <input type="text" th:field="*{contactNumber}"/>
+    <input type="submit" value="add">
+
+</form>
+</body>
+</html>
